@@ -1,0 +1,19 @@
+{
+  "selected_model": "linear_svm",
+  "classes": [
+    "FAKE",
+    "REAL"
+  ],
+  "tfidf_max_features": 20000,
+  "tfidf_ngram_range": [
+    1,
+    2
+  ],
+  "training_summary": {
+    "total_articles": 5978,
+    "train_articles": 4782,
+    "test_articles": 1196,
+    "vocabulary_size": 20000,
+    "test_size_ratio": 0.2
+  }
+}

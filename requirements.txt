@@ -1,0 +1,14 @@
+streamlit==1.60.0
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.1
+joblib==1.4.2
+beautifulsoup4==4.12.3
+requests==2.32.3
+newspaper3k==0.2.8
+lxml_html_clean==0.1.1
+matplotlib==3.9.0
+plotly==5.22.0
+wordcloud==1.9.3
+nltk==3.8.1
+lxml==5.2.2
